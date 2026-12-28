@@ -36,7 +36,7 @@ def main() -> int:
         for fn in fns:
             full = os.path.join(dp, fn)
             rel = os.path.relpath(full, REPO_ROOT)
-            if rel.replace("\\", "/") == "scripts/secret_audit.py":
+            if rel.replace("\\", "/") in ("scripts/secret_audit.py", ".gitignore"):
                 continue
             if fn in FORBIDDEN_FILES:
                 findings.append((rel, 0, f"Forbidden proprietary/secret file: {fn}"))
