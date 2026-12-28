@@ -17,7 +17,7 @@ TITAN MCP Hub is engineered for strict local privacy and least-privilege executi
 Always verify the SHA-256 hash of downloaded binaries against `SHA256SUMS.txt` attached to each official GitHub Release:
 
 ```powershell
-Get-FileHash .\TITAN-MCP-Hub-v0.1.0-alpha-win-x64.exe -Algorithm SHA256
+Get-FileHash .\TITAN-MCP-Hub-v0.1.0-alpha-win-x64.zip -Algorithm SHA256
 ```
 
 ## Reporting a Vulnerability

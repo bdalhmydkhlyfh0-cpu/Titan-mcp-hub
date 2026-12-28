@@ -57,12 +57,12 @@ flowchart LR
 ## Quick Start
 
 ### 1. Download & Launch the Binary
-1. Download `TITAN-MCP-Hub-v0.1.0-alpha-win-x64.exe` and `SHA256SUMS.txt` from the GitHub Releases tab.
+1. Download `TITAN-MCP-Hub-v0.1.0-alpha-win-x64.zip` and `SHA256SUMS.txt` from the GitHub Releases tab.
 2. Verify the checksum in PowerShell:
    ```powershell
-   Get-FileHash .\TITAN-MCP-Hub-v0.1.0-alpha-win-x64.exe -Algorithm SHA256
+   Get-FileHash .\TITAN-MCP-Hub-v0.1.0-alpha-win-x64.zip -Algorithm SHA256
    ```
-3. Run the standalone installer. The local gateway starts on `127.0.0.1:3008` (WebUI on `127.0.0.1:3009`).
+3. Extract the archive and launch `titan-gateway.exe`. The local gateway starts on `127.0.0.1:3008` (WebUI on `127.0.0.1:3009`).
 
 ### 2. Verify Everything in 2 Seconds (Zero-Dependency Node.js CLI)
 ```bash
