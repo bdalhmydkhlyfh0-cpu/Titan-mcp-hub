@@ -1,0 +1,27 @@
+# Secrets, keys, local databases, and runtime logs (NEVER commit)
+*.pem
+*.key
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.jsonl
+.env
+.env.*
+oauth_store.json
+platform_secrets.json
+platform_settings.json
+ckwg_config.json
+
+# Proprietary core source & build artifacts (distributed as compiled releases only)
+dist/
+build/
+*.exe
+*.pyd
+*.dll
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+_backups/
+_scratch/

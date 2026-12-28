@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "titan-mcp-hub": {
+      "command": "node",
+      "args": [
+        "cli/titan-cli.mjs",
+        "doctor"
+      ],
+      "env": {
+        "TITAN_HUB_HOST": "127.0.0.1",
+        "TITAN_HUB_PORT": "3008",
+        "TITAN_HUB_TOKEN": "REPLACE_WITH_YOUR_LOCAL_TITAN_TOKEN"
+      }
+    }
+  }
+}

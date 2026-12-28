@@ -1,0 +1,23 @@
+{
+  "bomFormat": "CycloneDX-Lite",
+  "specVersion": "1.5",
+  "product": {
+    "name": "TITAN MCP Hub",
+    "version": "0.1.0-alpha",
+    "author": "Khalifa",
+    "license": "Proprietary Community Alpha (All Rights Reserved)",
+    "platform": "Windows 11 x64"
+  },
+  "components": [
+    { "name": "titan-lazy-gateway", "type": "application", "distribution": "compiled-binary" },
+    { "name": "titan-adobe-2024-bridge", "type": "application", "distribution": "compiled-binary" },
+    { "name": "titan-cli.mjs", "type": "library", "runtime": "Node.js 18+ ESM", "dependencies": 0 },
+    { "name": "Python 3.12 Runtime", "type": "runtime", "license": "PSF-2.0" },
+    { "name": "Node.js Runtime", "type": "runtime", "license": "MIT" },
+    { "name": "mcp", "type": "library", "license": "MIT" },
+    { "name": "Pillow", "type": "library", "license": "MIT-CMU" },
+    { "name": "psutil", "type": "library", "license": "BSD-3-Clause" },
+    { "name": "cryptography", "type": "library", "license": "Apache-2.0 OR BSD-3-Clause" },
+    { "name": "@srbhptl39/mcp-superassistant-proxy", "type": "library", "license": "MIT" }
+  ]
+}

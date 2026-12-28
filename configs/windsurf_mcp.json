@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "titan-mcp-hub": {
+      "transport": "streamable-http",
+      "host": "127.0.0.1",
+      "port": 3008,
+      "path": "/mcp?profile=smart",
+      "headers": {
+        "Authorization": "Bearer REPLACE_WITH_YOUR_LOCAL_TITAN_TOKEN"
+      }
+    }
+  }
+}

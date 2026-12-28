@@ -1,0 +1,20 @@
+TITAN MCP Hub v0.1.0-alpha — Third-Party Open-Source Notices
+Copyright (c) 2026 Khalifa. All Rights Reserved.
+
+The compiled TITAN MCP Hub Community Alpha distribution bundles or interacts with
+the following independent third-party open-source components under their respective
+permissive licenses:
+
+1. Python 3.12 Runtime — Python Software Foundation License (PSF-2.0)
+2. Node.js Runtime — MIT License
+3. Go Standard Library (compiled core binaries) — BSD-3-Clause License
+4. mcp (Model Context Protocol Python SDK) — MIT License
+5. Pillow — MIT-CMU License
+6. psutil — BSD-3-Clause License
+7. cryptography — Apache-2.0 / BSD-3-Clause Dual License
+8. SQLite (FTS5/BM25 embedded via Python stdlib) — Public Domain
+9. @srbhptl39/mcp-superassistant-proxy — MIT License
+
+Adobe®, Adobe Photoshop®, and Adobe Illustrator® are registered trademarks of
+Adobe Inc. TITAN MCP Hub is an independent automation bridge and is not
+affiliated with, sponsored by, or endorsed by Adobe Inc.
